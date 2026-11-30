@@ -20,7 +20,7 @@
 </p>
 
 <p>
-  Outside of coding, I enjoy photography, creative projects, and learning new things.
+  Outside of coding, I enjoy photography, learning new languages, and puzzles.
 </p>
 
 <h3>Currently exploring</h3>
